@@ -1,0 +1,8 @@
+{
+  "name": "Himanshu Dental Care",
+  "description": "Premium multi-page dental clinic website with a luxury healthcare design, appointments, services, and AI assistant UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
